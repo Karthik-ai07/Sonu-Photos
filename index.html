@@ -1,0 +1,391 @@
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonu Photos — Premium Photography Studio in Raebareli</title>
+    <meta name="description" content="Sonu Photos - Timeless wedding, portrait, event and studio photography in Raebareli. Visit us at Sukhmani Palace Complex, Hospital Rd, Raebareli.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        accent: '#B89764',
+                        ink: '#1A1A1A',
+                        paper: '#FCFBFA',
+                        mist: '#F0EDE9'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .glass { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity .8s ease, transform .8s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #B89764; border-radius: 4px; }
+    </style>
+</head>
+<body class="bg-paper text-ink font-sans selection:bg-accent/20 selection:text-ink">
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="mx-auto max-w-[1400px] px-6 lg:px-8">
+            <div class="mt-4 glass bg-white/70 border border-black/[0.06] rounded-2xl px-6 py-4 flex items-center justify-between shadow-sm">
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-full border border-accent flex items-center justify-center">
+                        <span class="font-serif text-lg font-medium text-accent">S</span>
+                    </div>
+                    <div class="leading-tight">
+                        <p class="font-serif text-[1.15rem] tracking-wide font-medium">SONU PHOTOS</p>
+                        <p class="text-[10px] tracking-[0.3em] text-ink/60 -mt-1">RAEBARELI</p>
+                    </div>
+                </a>
+                <nav class="hidden md:flex items-center gap-10 text-[14px] font-medium">
+                    <a href="#portfolio" class="hover:text-accent transition">Portfolio</a>
+                    <a href="#services" class="hover:text-accent transition">Services</a>
+                    <a href="#about" class="hover:text-accent transition">About</a>
+                    <a href="#contact" class="hover:text-accent transition">Contact</a>
+                </nav>
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="tel:+919415722845" class="px-5 py-2.5 rounded-xl bg-ink text-white text-sm font-medium hover:bg-ink/90 transition">Call Now</a>
+                </div>
+                <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-black/5">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+            <div id="mobileMenu" class="md:hidden hidden mt-2 glass bg-white/90 border border-black/[0.06] rounded-2xl p-4 shadow-sm">
+                <nav class="flex flex-col gap-3 text-[15px] font-medium">
+                    <a href="#portfolio" class="py-2 px-3 rounded-lg hover:bg-black/[0.04]">Portfolio</a>
+                    <a href="#services" class="py-2 px-3 rounded-lg hover:bg-black/[0.04]">Services</a>
+                    <a href="#about" class="py-2 px-3 rounded-lg hover:bg-black/[0.04]">About</a>
+                    <a href="#contact" class="py-2 px-3 rounded-lg hover:bg-black/[0.04]">Contact</a>
+                    <a href="tel:+919415722845" class="mt-2 py-2.5 px-3 rounded-xl bg-ink text-white text-center">Call +91 94157 22845</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative min-h-[95vh] flex items-center pt-32">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=1920&auto=format&fit=crop" class="w-full h-full object-cover" alt="Wedding photography">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-paper"></div>
+        </div>
+        <div class="relative z-10 mx-auto max-w-[1400px] px-6 lg:px-8 w-full">
+            <div class="max-w-3xl text-white">
+                <p class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs tracking-[0.2em] mb-6">EST. RAEBARELI • SINCE 2005</p>
+                <h1 class="font-serif text-5xl md:text-7xl leading-[1.05] font-medium">Timeless Photography,<br><span class="text-white/80 italic">Crafted with Class</span></h1>
+                <p class="mt-6 text-lg text-white/80 max-w-xl font-light leading-relaxed">Wedding stories, soulful portraits, and elegant studio work. Sonu Photos brings a minimal, editorial approach to every frame.</p>
+                <div class="mt-10 flex flex-wrap gap-4">
+                    <a href="#contact" class="px-7 py-3.5 rounded-xl bg-white text-ink font-medium hover:bg-white/90 transition">Book Your Session</a>
+                    <a href="#portfolio" class="px-7 py-3.5 rounded-xl border border-white/30 text-white font-medium hover:bg-white/10 transition">View Portfolio</a>
+                </div>
+                <div class="mt-14 flex items-center gap-8 text-sm text-white/70">
+                    <div>
+                        <p class="text-3xl font-serif text-white">18+</p>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="w-px h-10 bg-white/20"></div>
+                    <div>
+                        <p class="text-3xl font-serif text-white">2k+</p>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="w-px h-10 bg-white/20"></div>
+                    <div>
+                        <p class="text-3xl font-serif text-white">4.7 ★</p>
+                        <p>Google Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 md:py-32">
+        <div class="mx-auto max-w-[1400px] px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="fade-in">
+                <p class="text-accent font-medium tracking-[0.2em] text-xs mb-4">ABOUT SONU PHOTOS</p>
+                <h2 class="font-serif text-4xl md:text-5xl leading-tight mb-6">A Classy Studio in the Heart of Raebareli</h2>
+                <p class="text-[17px] leading-relaxed text-ink/70 mb-6">Located at <strong class="text-ink font-medium">Sukhmani Palace Complex, In front of Reform Club, Hospital Road, Raebareli</strong>, we blend traditional expertise with a clean, contemporary aesthetic. From intimate portraits to grand weddings, our work is defined by natural light, authentic emotions, and meticulous editing.</p>
+                <ul class="space-y-3 text-ink/80">
+                    <li class="flex gap-3"><span class="mt-1 w-1.5 h-1.5 rounded-full bg-accent"></span> Professional studio lighting & backdrop setup</li>
+                    <li class="flex gap-3"><span class="mt-1 w-1.5 h-1.5 rounded-full bg-accent"></span> Cinematic wedding films & designer albums</li>
+                    <li class="flex gap-3"><span class="mt-1 w-1.5 h-1.5 rounded-full bg-accent"></span> Passport, visa, and corporate headshots in 15 minutes</li>
+                </ul>
+                <div class="mt-10 flex gap-4">
+                    <a href="https://wa.me/919415722845" target="_blank" class="px-6 py-3 rounded-xl border border-ink/15 hover:border-accent hover:text-accent transition font-medium">WhatsApp Us</a>
+                    <a href="tel:+919415722845" class="px-6 py-3 rounded-xl bg-ink text-white font-medium">Call: 09415722845</a>
+                </div>
+            </div>
+            <div class="fade-in relative">
+                <div class="aspect-[4/5] rounded-[2rem] overflow-hidden border border-black/[0.08] shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=1200&auto=format&fit=crop" class="w-full h-full object-cover" alt="Studio">
+                </div>
+                <div class="absolute -bottom-8 -left-8 bg-white rounded-2xl shadow-xl border border-black/[0.06] p-6 w-64">
+                    <p class="text-xs tracking-[0.2em] text-ink/50 mb-2">VISIT US</p>
+                    <p class="font-medium leading-snug">Sukhmani Palace Complex,<br>Hospital Rd, Raebareli,<br>Uttar Pradesh 229001</p>
+                    <p class="mt-3 text-sm text-accent font-medium">Open Daily: 9:00 AM – 9:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 bg-mist/60 border-y border-black/[0.05]">
+        <div class="mx-auto max-w-[1400px] px-6 lg:px-8">
+            <div class="max-w-2xl mx-auto text-center mb-16 fade-in">
+                <p class="text-accent font-medium tracking-[0.2em] text-xs mb-4">SERVICES</p>
+                <h2 class="font-serif text-4xl md:text-5xl">What We Do Best</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group p-8 rounded-[1.75rem] bg-white border border-black/[0.06] hover:border-accent/40 hover:shadow-lg transition fade-in">
+                    <h3 class="font-serif text-2xl mb-3">Wedding Photography</h3>
+                    <p class="text-ink/70 leading-relaxed">Traditional, candid, and cinematic coverage with premium albums.</p>
+                </div>
+                <div class="group p-8 rounded-[1.75rem] bg-white border border-black/[0.06] hover:border-accent/40 hover:shadow-lg transition fade-in">
+                    <h3 class="font-serif text-2xl mb-3">Pre-Wedding Films</h3>
+                    <p class="text-ink/70 leading-relaxed">Story-driven shoots at your favourite locations around Raebareli.</p>
+                </div>
+                <div class="group p-8 rounded-[1.75rem] bg-white border border-black/[0.06] hover:border-accent/40 hover:shadow-lg transition fade-in">
+                    <h3 class="font-serif text-2xl mb-3">Portrait Studio</h3>
+                    <p class="text-ink/70 leading-relaxed">Elegant portraits for individuals, couples, maternity & newborn.</p>
+                </div>
+                <div class="group p-8 rounded-[1.75rem] bg-white border border-black/[0.06] hover:border-accent/40 hover:shadow-lg transition fade-in">
+                    <h3 class="font-serif text-2xl mb-3">Events & Functions</h3>
+                    <p class="text-ink/70 leading-relaxed">Engagements, birthdays, anniversaries, and corporate events.</p>
+                </div>
+                <div class="group p-8 rounded-[1.75rem] bg-white border border-black/[0.06] hover:border-accent/40 hover:shadow-lg transition fade-in">
+                    <h3 class="font-serif text-2xl mb-3">Passport & Visa Photos</h3>
+                    <p class="text-ink/70 leading-relaxed">Government-compliant photos ready in 15 minutes, with soft copy.</p>
+                </div>
+                <div class="group p-8 rounded-[1.75rem] bg-white border border-black/[0.06] hover:border-accent/40 hover:shadow-lg transition fade-in">
+                    <h3 class="font-serif text-2xl mb-3">Album Design & Print</h3>
+                    <p class="text-ink/70 leading-relaxed">Custom designer albums, frames, and premium printing services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="py-24 md:py-32">
+        <div class="mx-auto max-w-[1400px] px-6 lg:px-8">
+            <div class="flex flex-wrap items-end justify-between gap-6 mb-12">
+                <div class="fade-in">
+                    <p class="text-accent font-medium tracking-[0.2em] text-xs mb-4">PORTFOLIO</p>
+                    <h2 class="font-serif text-4xl md:text-5xl">Recent Work</h2>
+                </div>
+                <div class="flex gap-2 p-1 rounded-xl bg-mist border border-black/[0.06]">
+                    <button data-filter="all" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium bg-ink text-white">All</button>
+                    <button data-filter="wedding" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium hover:bg-white">Wedding</button>
+                    <button data-filter="portrait" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium hover:bg-white">Portrait</button>
+                    <button data-filter="event" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium hover:bg-white">Event</button>
+                </div>
+            </div>
+            
+            <div id="gallery" class="columns-1 sm:columns-2 lg:columns-3 gap-5 [column-fill:_balance]">
+                <div class="mb-5 break-inside-avoid relative group cursor-pointer gallery-item" data-cat="wedding">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=800&auto=format&fit=crop" class="w-full rounded-2xl" alt="">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 rounded-2xl transition"></div>
+                </div>
+                <div class="mb-5 break-inside-avoid relative group cursor-pointer gallery-item" data-cat="portrait">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800&auto=format&fit=crop" class="w-full rounded-2xl" alt="">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 rounded-2xl transition"></div>
+                </div>
+                <div class="mb-5 break-inside-avoid relative group cursor-pointer gallery-item" data-cat="wedding">
+                    <img src="https://images.unsplash.com/photo-1460364157752-926555f2b646?q=80&w=800&auto=format&fit=crop" class="w-full rounded-2xl" alt="">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 rounded-2xl transition"></div>
+                </div>
+                <div class="mb-5 break-inside-avoid relative group cursor-pointer gallery-item" data-cat="event">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=800&auto=format&fit=crop" class="w-full rounded-2xl" alt="">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 rounded-2xl transition"></div>
+                </div>
+                <div class="mb-5 break-inside-avoid relative group cursor-pointer gallery-item" data-cat="portrait">
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop" class="w-full rounded-2xl" alt="">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 rounded-2xl transition"></div>
+                </div>
+                <div class="mb-5 break-inside-avoid relative group cursor-pointer gallery-item" data-cat="wedding">
+                    <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?q=80&w=800&auto=format&fit=crop" class="w-full rounded-2xl" alt="">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 rounded-2xl transition"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-ink text-white">
+        <div class="mx-auto max-w-[1100px] px-6 lg:px-8 text-center">
+            <p class="text-accent font-medium tracking-[0.2em] text-xs mb-4">TESTIMONIALS</p>
+            <h2 class="font-serif text-4xl mb-12">Clients Love Our Work</h2>
+            <div id="testimonial" class="relative min-h-[180px] flex items-center justify-center">
+                <div class="max-w-3xl">
+                    <p id="quote" class="text-xl md:text-2xl font-light leading-relaxed italic">"Sonu Photos captured our wedding so beautifully. The team was punctual, professional, and the album quality is outstanding. Highly recommended in Raebareli!"</p>
+                    <p id="author" class="mt-6 font-medium">— Priya & Ankit, Raebareli</p>
+                </div>
+            </div>
+            <div class="flex justify-center gap-2 mt-8">
+                <button class="t-dot w-2.5 h-2.5 rounded-full bg-white"></button>
+                <button class="t-dot w-2.5 h-2.5 rounded-full bg-white/30"></button>
+                <button class="t-dot w-2.5 h-2.5 rounded-full bg-white/30"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 md:py-32">
+        <div class="mx-auto max-w-[1400px] px-6 lg:px-8 grid lg:grid-cols-2 gap-16">
+            <div class="fade-in">
+                <p class="text-accent font-medium tracking-[0.2em] text-xs mb-4">CONTACT</p>
+                <h2 class="font-serif text-4xl md:text-5xl mb-6">Visit Our Studio</h2>
+                <div class="space-y-6 text-[16px]">
+                    <div>
+                        <p class="text-xs tracking-[0.2em] text-ink/50 mb-2">ADDRESS</p>
+                        <p class="font-medium leading-relaxed">Sukhmani Palace Complex, Infront of Reform Club B,<br>District Hospital Rd, Raebareli,<br>Uttar Pradesh 229001</p>
+                    </div>
+                    <div>
+                        <p class="text-xs tracking-[0.2em] text-ink/50 mb-2">PHONE</p>
+                        <a href="tel:+919415722845" class="text-2xl font-serif hover:text-accent transition">09415722845</a>
+                    </div>
+                    <div>
+                        <p class="text-xs tracking-[0.2em] text-ink/50 mb-2">HOURS</p>
+                        <p class="font-medium">Daily: 9:00 AM – 9:00 PM</p>
+                        <p class="text-ink/60 text-sm">Closed on major national holidays</p>
+                    </div>
+                </div>
+                <div class="mt-10 rounded-2xl overflow-hidden border border-black/[0.08] h-[280px]">
+                    <iframe src="https://maps.google.com/maps?q=Sukhmani%20Palace%20Complex%2C%20Infront%20of%20Reform%20Club%2C%20Hospital%20Road%2C%20Raebareli&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="fade-in lg:pl-12">
+                <div class="bg-white border border-black/[0.08] rounded-[2rem] p-8 md:p-10 shadow-sm">
+                    <h3 class="font-serif text-3xl mb-2">Book a Session</h3>
+                    <p class="text-ink/70 mb-8">Fill the form and we’ll call you back within 30 minutes.</p>
+                    <form id="bookingForm" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <input required name="name" placeholder="Full Name" class="w-full px-4 py-3.5 rounded-xl border border-black/10 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 transition">
+                            <input required name="phone" type="tel" placeholder="Phone Number" class="w-full px-4 py-3.5 rounded-xl border border-black/10 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 transition">
+                        </div>
+                        <select name="service" class="w-full px-4 py-3.5 rounded-xl border border-black/10 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 transition bg-white">
+                            <option>Wedding Photography</option>
+                            <option>Pre-Wedding Shoot</option>
+                            <option>Portrait Studio</option>
+                            <option>Event Coverage</option>
+                            <option>Passport Photo</option>
+                        </select>
+                        <input name="date" type="date" class="w-full px-4 py-3.5 rounded-xl border border-black/10 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 transition">
+                        <textarea name="message" rows="4" placeholder="Tell us about your requirement..." class="w-full px-4 py-3.5 rounded-xl border border-black/10 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 transition"></textarea>
+                        <button type="submit" class="w-full py-4 rounded-xl bg-ink text-white font-medium hover:bg-ink/90 transition">Request Callback</button>
+                        <p class="text-xs text-center text-ink/50">By submitting, you agree to be contacted at the provided number.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-black/[0.06] py-10">
+        <div class="mx-auto max-w-[1400px] px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-ink/60">
+            <p>© <span id="year"></span> Sonu Photos, Raebareli. All rights reserved.</p>
+            <p>Made with care in Raebareli • <a href="tel:+919415722845" class="hover:text-accent">09415722845</a></p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 bg-black/90 z-[100] hidden items-center justify-center p-4">
+        <img id="lightboxImg" src="" class="max-w-full max-h-[90vh] rounded-xl shadow-2xl" alt="">
+        <button id="closeLb" class="absolute top-6 right-6 text-white/80 hover:text-white text-3xl">&times;</button>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-ink text-white px-6 py-3 rounded-xl shadow-lg opacity-0 pointer-events-none transition">Message sent! We'll call you soon.</div>
+
+    <script>
+        // Mobile menu
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+        // Header shadow on scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) header.classList.add('drop-shadow-sm');
+            else header.classList.remove('drop-shadow-sm');
+        });
+
+        // Fade in observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Portfolio filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const items = document.querySelectorAll('.gallery-item');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('bg-ink','text-white'));
+                btn.classList.add('bg-ink','text-white');
+                const cat = btn.dataset.filter;
+                items.forEach(it => {
+                    it.style.display = (cat === 'all' || it.dataset.cat === cat) ? 'block' : 'none';
+                });
+            });
+        });
+
+        // Lightbox
+        const lb = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lightboxImg');
+        document.querySelectorAll('.gallery-item img').forEach(img => {
+            img.addEventListener('click', () => {
+                lbImg.src = img.src;
+                lb.classList.remove('hidden');
+                lb.classList.add('flex');
+            });
+        });
+        document.getElementById('closeLb').addEventListener('click', () => lb.classList.add('hidden'));
+
+        // Testimonials rotator
+        const testimonials = [
+            {q:"Sonu Photos captured our wedding so beautifully. The team was punctual, professional, and the album quality is outstanding. Highly recommended in Raebareli!", a:"— Priya & Ankit, Raebareli"},
+            {q:"Quick passport photos with perfect lighting. Got digital copy on WhatsApp instantly. Very cooperative staff.", a:"— Mohit Srivastava"},
+            {q:"Our pre-wedding shoot was magical. Cinematic video and natural poses. Worth every penny!", a:"— Simran & Rahul"}
+        ];
+        let ti = 0;
+        const quoteEl = document.getElementById('quote');
+        const authorEl = document.getElementById('author');
+        const dots = document.querySelectorAll('.t-dot');
+        setInterval(() => {
+            ti = (ti + 1) % testimonials.length;
+            quoteEl.textContent = testimonials[ti].q;
+            authorEl.textContent = testimonials[ti].a;
+            dots.forEach((d,i)=> d.classList.toggle('bg-white/30', i!==ti));
+            dots.forEach((d,i)=> d.classList.toggle('bg-white', i===ti));
+        }, 5000);
+
+        // Form
+        document.getElementById('bookingForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const toast = document.getElementById('toast');
+            toast.style.opacity = '1';
+            toast.style.pointerEvents = 'auto';
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.pointerEvents = 'none';
+                e.target.reset();
+            }, 3000);
+        });
+
+        // Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
